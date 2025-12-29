@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<databaseChangeLog
+        xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog
+        http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-latest.xsd">
+    <changeSet id="insert-users" author="dias">
+        <insert tableName="users">
+            <column name="username" value="dias.admin"/>
+            <column name="email" value="dias.admin@gmail.com"/>
+            <column name="password" value="$2a$10$yMI6hgaKAqJNaAOIKe/iaOkRBkzs4Vgs.cijk1HzlYprm8YzX40ba"/>
+            <column name="permission_id" value="1"/>
+            <column name="profile_id" value="1"/>
+            <column name="is_account_non_locked" value="true"/>
+            <column name="is_enabled" value="true"/>
+        </insert>
+        <insert tableName="users">
+            <column name="username" value="nurtas"/>
+            <column name="email" value="nurtas@gmail.com"/>
+            <column name="password" value="$2a$10$wHT4nVOs.YfDJUthB4h7EO9GSIqxP/Ga.y1uMLsMvIO83dw3dq20q"/>
+            <column name="permission_id" value="2"/>
+            <column name="profile_id" value="2"/>
+            <column name="is_account_non_locked" value="true"/>
+            <column name="is_enabled" value="true"/>
+        </insert>
+        <insert tableName="users">
+            <column name="username" value="shyngys"/>
+            <column name="email" value="shyngys@gmail.com"/>
+            <column name="password" value="$2a$10$wHT4nVOs.YfDJUthB4h7EO9GSIqxP/Ga.y1uMLsMvIO83dw3dq20q"/>
+            <column name="permission_id" value="3"/>
+            <column name="profile_id" value="3"/>
+            <column name="is_account_non_locked" value="true"/>
+            <column name="is_enabled" value="true"/>
+        </insert>
+    </changeSet>
+</databaseChangeLog>

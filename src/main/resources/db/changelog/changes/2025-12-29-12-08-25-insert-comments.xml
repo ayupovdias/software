@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<databaseChangeLog
+        xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog
+        http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-latest.xsd">
+    <changeSet id="insert-comments" author="system">
+        <insert tableName="comments">
+            <column name="content" value="Please review the schema design"/>
+            <column name="task_id" value="1"/>
+            <column name="user_id" value="3"/>
+        </insert>
+        <insert tableName="comments">
+            <column name="content" value="I'll start working on this tomorrow"/>
+            <column name="task_id" value="2"/>
+            <column name="user_id" value="3"/>
+        </insert>
+        <insert tableName="comments">
+            <column name="content" value="Documentation is ready for review"/>
+            <column name="task_id" value="3"/>
+            <column name="user_id" value="3"/>
+        </insert>
+    </changeSet>
+
+</databaseChangeLog>

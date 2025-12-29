@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<databaseChangeLog
+        xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog
+        http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-latest.xsd">
+    <changeSet id="insert-tasks" author="dias">
+    <insert tableName="tasks">
+        <column name="title" value="Design Database Schema"/>
+        <column name="description" value="Create ER diagram and SQL scripts"/>
+        <column name="status" value="1"/>
+        <column name="deadline" value="2025-03-15"/>
+        <column name="created_by" value="2"/>
+        <column name="assigned_to" value="3"/>
+    </insert>
+    <insert tableName="tasks">
+        <column name="title" value="Implement REST API"/>
+        <column name="description" value="Create controllers and services"/>
+        <column name="status" value="0"/>
+        <column name="deadline" value="2025-03-20"/>
+        <column name="created_by" value="2"/>
+        <column name="assigned_to" value="3"/>
+    </insert>
+        <insert tableName="tasks">
+            <column name="title" value="Write Documentation"/>
+            <column name="description" value="Document all endpoints and models"/>
+            <column name="status" value="2"/>
+            <column name="deadline" value="2025-03-10"/>
+            <column name="created_by" value="2"/>
+            <column name="assigned_to" value="3"/>
+        </insert>
+    </changeSet>
+</databaseChangeLog>

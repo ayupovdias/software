@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<databaseChangeLog
+        xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog
+        http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-latest.xsd">
+    <changeSet id="insert-profiles" author="dias">
+        <insert tableName="profiles">
+            <column name="name" value="Dias"/>
+            <column name="surname" value="Ayupov"/>
+            <column name="address" value="Taugul"/>
+            <column name="age" value="19"/>
+        </insert>
+        <insert tableName="profiles">
+            <column name="name" value="Nurzhan"/>
+            <column name="surname" value="Nurgali"/>
+            <column name="address" value="Orbita-1"/>
+            <column name="age" value="19"/>
+        </insert>
+        <insert tableName="profiles">
+            <column name="name" value="Shyngys"/>
+            <column name="surname" value="Bolatov"/>
+            <column name="address" value="Cherepanova"/>
+            <column name="age" value="20"/>
+        </insert>
+    </changeSet>
+</databaseChangeLog>
